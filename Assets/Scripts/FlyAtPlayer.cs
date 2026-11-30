@@ -31,7 +31,6 @@ public class FlyAtPlayer : MonoBehaviour
     {
         // Lanuch();
         StartCoroutine(DelayedLanuch());
-
     }
 
     // Update is called once per frame
